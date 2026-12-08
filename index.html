@@ -116,8 +116,10 @@
       justify-content: center;
       padding: env(safe-area-inset-top, 0px) 0 env(safe-area-inset-bottom, 0px);
     }
-    header { flex: none; justify-content: flex-start; padding: 0 16px; }
-    .tagline { margin: 40px 0; }
+    /* logo sits 16px lower (padding-top) and 16px closer to the tagline; the rest
+       of the stack stays where it was */
+    header { flex: none; justify-content: flex-start; padding: 16px 16px 0; }
+    .tagline { margin: 24px 0 40px; }
     footer { flex: none; padding: 40px 16px 0; }
     .soon { font-size: min(28px, 7.4vw); white-space: nowrap; }
   }
