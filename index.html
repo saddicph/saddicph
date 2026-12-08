@@ -119,10 +119,11 @@
       justify-content: center;
       padding: env(safe-area-inset-top, 0px) 0 env(safe-area-inset-bottom, 0px);
     }
-    /* logo sits 16px lower (padding-top); the tagline is centred between logo
-       and square (32px each side) */
+    /* logo sits 16px lower (padding-top). The tagline is optically centred between
+       the bottom of the letters "addi" (≈5px above the image bottom, where only the
+       S tail reaches) and the square: ≈38px of air each side of the capitals. */
     header { flex: none; justify-content: flex-start; padding: 16px 16px 0; }
-    .tagline { margin: 32px 0; }
+    .tagline { margin: 29.5px 0 34.5px; }
     footer { flex: none; padding: 40px 16px 0; }
     .soon { font-size: min(28px, 7.4vw); white-space: nowrap; }
   }
